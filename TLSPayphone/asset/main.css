@@ -1,0 +1,174 @@
+html {
+  background-color : rgb(255, 255, 255);
+  font-family: Telstra Akkurat,Helvetica Neue,Helvetica,Arial,sans-serif
+}
+
+h1 {
+  margin-top: 5px;
+}
+
+h2 {
+  margin-top: 5px;
+}
+
+body {
+  background-color : rgb(255, 255, 255);
+  background-attachment: fixed;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0px;
+}
+
+.logo{
+  height: 30px;
+  width: 30px;
+  margin-top: 2px;
+  padding-left: 3%;
+}
+
+.topBorder {
+  background: linear-gradient(90deg, rgb(160, 20, 140) 0%, rgb(255, 173, 110) 31%, rgb(255, 122, 163) 100%);
+  border-radius: 0px;
+  height: 2px;
+  width: 100%;
+  margin-bottom: 10px;
+
+}
+
+.headerSection{
+  border-radius: 0px;
+  height: 50px;
+  width:100%;
+  margin-top: 0px;
+}
+
+.tcom-pageheader-content-container {
+  height: auto;
+  justify-content: center;
+  transform: translateX(0);
+  width: 90%;
+  padding: 16px 16px 16px 16px;
+  margin-left: 3px;
+  margin-top: -3px;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-shrink: 0;
+  border-left: 10px solid;
+  border-image: linear-gradient(180deg,#a0148c,#ffad6e 30%,#ff7aa3);
+  border-image-slice: 1;
+
+}
+
+.tcom-pageheader-headline {
+  color: rgb(40, 40, 40);
+  font-family: Telstra Akkurat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  line-height: 45px;
+}
+
+.tcom-pageheader-subheadline {
+  color: rgb(40, 40, 40);
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  line-height: 34px;
+}
+
+.styledParagraph {
+  color: rgb(65, 65, 65);
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 0.15px;
+  line-height: 22px;
+}
+
+.tcom-pageheader-bodycopy {
+  color: rgb(65, 65, 65);
+  font-family: Telstra Akkurat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 0.15px;
+  line-height: 22px;
+}
+
+.tcom-cta-container {
+  padding: 0px 16px 0px 24px;
+}
+
+.tcom-cta-container-scroll {
+  padding: 0px 10px 0px 15px;
+  height: calc(20vh);
+  overflow-x: hidden;
+  background-image: none;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(170, 170, 170, 1);
+  border-radius: 0px;
+  color: rgb(65, 65, 65);
+  font-size: 16px;
+  font-weight: normal;
+  font-family: Telstra Akkurat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  letter-spacing: 0.15px;
+  line-height: 22px;
+}
+
+.tcom-cta-container-textArea {
+  width: 100%;
+  height: 150px;
+  padding: 8px;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(170, 170, 170, 1);
+  border-radius: 2px;
+  resize: none;
+  color: rgb(65, 65, 65);
+  font-size: 16px;
+  font-weight: normal;
+  font-family: Telstra Akkurat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  letter-spacing: 0.15px;
+  line-height: 22px;
+}
+
+.tcom-connect-button {
+  display: block;
+  width: 200px;
+  height: 45px;
+  color: #fff!important;
+  background: rgb(0, 98, 218);
+  padding-top: 20px;
+  text-align: center;
+  border-radius: 4px;
+  font-weight: bold;
+  line-height: 20px;
+  text-decoration: none;
+  margin-top: 24px;
+
+}
+
+/* Use a media query to add a breakpoint at 800px: */
+@media screen and (min-width: 500px) {
+  .mainSection {
+    width: 500px;
+    position: relative;
+    z-index: 2;
+    margin: 0px auto;
+    padding: 0px;
+  }
+/*
+  .tcom-cta-container-scroll {
+    height: calc(35vh);
+  }*/
+}
+
+/* Use a media query to add a breakpoint at 800px: */
+@media screen and (min-device-width: 380px) and (min-height: 600px) {
+  .tcom-cta-container-scroll {
+    height: calc(38vh);
+  }
+}
+
